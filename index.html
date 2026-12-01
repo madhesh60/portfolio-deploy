@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>By Madhesh</title>
+  <meta name="description" content="Engineering projects by Madhesh, from finding lost fishing gear in sonar surveys to building persistent memory for AI agents. Explore the code, contributions and writing.">
+  <meta name="author" content="Madhesh">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://madhesh60.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="By Madhesh">
+  <meta property="og:description" content="Engineering projects by Madhesh, from finding lost fishing gear in sonar surveys to building persistent memory for AI agents. Explore the code, contributions and writing.">
+  <meta property="og:url" content="https://madhesh60.github.io/portfolio/">
+  <meta property="og:image" content="https://madhesh60.github.io/portfolio/Assets/photo.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="Assets/favicon.svg">
+  <script>
+    // Apply a saved preference before the first paint, including local file previews.
+    const root = document.documentElement;
+    try {
+      const preview = location.protocol === 'file:' && new URLSearchParams(location.search).get('theme');
+      const theme = preview || localStorage.getItem('portfolio-theme');
+      if (theme === 'dark' || theme === 'light') root.dataset.preference = theme;
+    } catch {}
+    root.dataset.theme = root.dataset.preference || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="portfolio.js"></script>
+</head>
+
+<body>
+
+  <a class="skip" href="#main">Skip to portfolio</a>
+  <header id="top" class="site-header">
+    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+      <svg class="moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 14A8.8 8.8 0 0 1 10 3.5 8.8 8.8 0 1 0 20.5 14Z"/></svg>
+      <svg class="sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+    </button>
+    <h1 class="wordmark">Madhesh T</h1>
+    <ul class="focus" aria-label="Focus areas">
+      <li>Computer Vision</li>
+      <li>Deep Learning</li>
+      <li>Large Language Models</li>
+      <li>AI Agents</li>
+      <li>Open Source</li>
+    </ul>
+    <nav class="links" aria-label="Contact and profiles">
+      <a href="mailto:madheshsasikala81@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Email
+      </a>
+      <a href="https://github.com/madhesh60" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/madhesh77" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://x.com/madhesh00" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+        X
+      </a>
+      <a href="https://medium.com/@madheshsasikala81" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        Medium
+      </a>
+      <a class="resume" href="RESUME.pdf" download="Madhesh-T-Resume.pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 19h16"/></svg>
+        Download résumé
+      </a>
+    </nav>
+    <nav class="contents" aria-label="Portfolio sections">
+      <a href="#projects">Projects</a>
+      <a href="#open-source">Open source</a>
+      <a href="#playground">Weekend projects</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#blog">Writing</a>
+    </nav>
+  </header>
+
+  <main id="main">
+  <section id="about">
+    <h2>About</h2>
+    <p class="lede">
+      I study information technology. I’m interested in how machines interpret images and language.
+      Most of my projects start with something I’ve been reading about and want to try for myself.
+    </p>
+    <p>
+      I write about what I learn along the way. Sometimes that’s a short note, and sometimes it turns into a blog post.
+      I also enjoy contributing to open source. Working on a shared codebase gives me a chance
+      to learn from other developers and improve tools that people use.
+    </p>
+    <p>For a little about me beyond engineering, see my <a href="outside-work.html">personal notes</a>.</p>
+    <dl class="areas">
+      <div>
+        <dt>Computer vision</dt>
+        <dd>I’m interested in how computers learn from images and video and make sense of the visual world.</dd>
+      </div>
+      <div>
+        <dt>Language models</dt>
+        <dd>My interests range from how language models are built and trained to how they find and use information.</dd>
+      </div>
+      <div>
+        <dt>Open source and writing</dt>
+        <dd>Open source gives me a chance to build with others and share what I learn through code and writing.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section id="projects">
+    <h2>Selected projects</h2>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/molecule.svg" target="_blank" rel="noopener">
+        <img src="Assets/molecule.svg" alt="Molecule" width="600" height="338" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/madhesh60/molecule" target="_blank" rel="noopener">Molecule</a></h3>
+        <p class="stack">Python · FastMCP · SQLite · Sentence-Transformers</p>
+        <p>Molecule gives AI agents persistent memory and retrieves individual sections of long documents. Returning only the relevant section reduced context token use by about 78% in this project.</p>
+        <details class="project-note">
+          <summary>How memory and retrieval work</summary>
+          <p>The server splits Markdown by heading and ranks sections using embeddings, BM25 and heading matches. Agent feedback informs subsequent rankings. A separate pipeline extracts facts from transcripts without a language-model call, removes duplicates, flags conflicts and expires stale records.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/creo.webp" target="_blank" rel="noopener">
+        <img src="Assets/creo-card.webp"
+             srcset="Assets/creo-thumb.webp 136w, Assets/creo-card.webp 300w"
+             sizes="(max-width: 640px) min(100vw, 360px), 136px" alt="CREO for Retail" width="300" height="168" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/madhesh60/CREO-for-retail" target="_blank" rel="noopener">CREO for Retail</a></h3>
+        <p class="stack">Python · FastAPI · React · OpenCV · Docker · Kubernetes</p>
+        <p>CREO checks retail advertisements against brand rules before generating the artwork. Catching prohibited claims and layout violations early reduced rejections by about 60%. The project placed among the top 40 of more than 8,000 teams at the Tesco Retail Hackathon.</p>
+        <details class="project-note">
+          <summary>How an advertisement is checked</summary>
+          <p>An OpenCV pipeline detects people and alcohol so the validator can apply the relevant restrictions. A geometric layout solver then fits the approved elements to each output format, keeping them clear of reserved areas and one another.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/logos.svg" target="_blank" rel="noopener">
+        <img src="Assets/logos.svg" alt="Logos" width="600" height="338" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/madhesh60/logos_reasoning_agent" target="_blank" rel="noopener">Logos</a></h3>
+        <p class="stack">Azure AI Foundry · Python · FastAPI · MCP · Docker</p>
+        <p>Logos turns a research brief into an industry report. Six specialised agents on Azure AI Foundry pass their findings from planning and research through competitive analysis and writing.</p>
+        <details class="project-note">
+          <summary>How research carries across stages</summary>
+          <p>Each agent receives the context accumulated by earlier stages. Tavily and Bing provide live web search through the Model Context Protocol. Separate memory layers track entities, user profiles and context across sessions for financial and technical research.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/depth.svg" target="_blank" rel="noopener">
+        <img src="Assets/depth.svg" alt="DEPTH" width="600" height="338" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/madhesh60/depth" target="_blank" rel="noopener">DEPTH</a></h3>
+        <p class="stack">Python · OpenCV · AWS Graviton</p>
+        <p>DEPTH helps reviewers find lost fishing gear in side-scan sonar surveys. A CPU-only OpenCV detector flags derelict crab pots and wreck debris for review before a recovery plan is approved. The project received a $150 implementation award at the OpenCV AI Competition with AWS.</p>
+        <details class="project-note">
+          <summary>How detections reach a reviewer</summary>
+          <p>A calibration step estimates, at 95% confidence, how many pots will reach review and checks whether the estimate applies to the recording under inspection. The detection pipeline runs on AWS Graviton.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/icl.svg" target="_blank" rel="noopener">
+        <img src="Assets/icl.svg" alt="ICL" width="600" height="338" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/madhesh60/ICL" target="_blank" rel="noopener">ICL</a> <span class="status">In progress</span></h3>
+        <p class="stack">Qwen3-4B · vLLM · Python · BM25</p>
+        <p>This ongoing FlagOS challenge project studies how examples in a prompt affect automatic data annotation. The task requires Qwen3-4B to label eight test sets using at least 30,000 tokens of demonstrations per prompt, without fine-tuning.</p>
+        <details class="project-note">
+          <summary>What the experiments compare</summary>
+          <p>The experiments vary demonstration selection, ordering and context length. Prefix caching supports repeated prompts, constrained decoding keeps outputs parseable, and calibration addresses uneven label frequencies. Other trials derive guidelines and programs from the demonstrations.</p>
+        </details>
+      </div>
+    </article>
+  </section>
+
+  <section id="open-source">
+    <h2>Open Source</h2>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/executorch.webp" target="_blank" rel="noopener">
+        <img src="Assets/executorch-card.webp"
+             srcset="Assets/executorch-thumb.webp 136w, Assets/executorch-card.webp 300w"
+             sizes="(max-width: 640px) min(100vw, 360px), 136px" alt="PyTorch ExecuTorch" width="300" height="146" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/pytorch/executorch/pull/19508" target="_blank" rel="noopener">PyTorch ExecuTorch</a></h3>
+        <p class="stack">pytorch/executorch · pull request #19508 · merged</p>
+        <p>
+          Unified the Android developer documentation for ExecuTorch: added the Java API reference to the main site,
+          restructured the Android SDK sidebar, and fixed CI failures in link checking and Google-style Java
+          formatting, so Android developers get a single, consistent onboarding path.
+        </p>
+      </div>
+    </article>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/sktime.webp" target="_blank" rel="noopener">
+        <img src="Assets/sktime-card.webp"
+             srcset="Assets/sktime-thumb.webp 136w, Assets/sktime-card.webp 300w"
+             sizes="(max-width: 640px) min(100vw, 360px), 136px" alt="sktime" width="300" height="146" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/sktime/sktime/pull/9546" target="_blank" rel="noopener">sktime</a></h3>
+        <p class="stack">sktime/sktime · pull request #9546 · GitHub Actions</p>
+        <p>
+          A GitHub Actions workflow that posts step-by-step guidance when code-quality checks fail on a pull request,
+          replacing opaque CI errors with instructions for fixing formatting locally with pre-commit. Aimed at
+          first-time contributors.
+        </p>
+      </div>
+    </article>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/cyclops.webp" target="_blank" rel="noopener">
+        <img src="Assets/cyclops-card.webp"
+             srcset="Assets/cyclops-thumb.webp 136w, Assets/cyclops-card.webp 300w"
+             sizes="(max-width: 640px) min(100vw, 360px), 136px" alt="Cyclops" width="300" height="148" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/cyclops-ui/cyclops/issues/885" target="_blank" rel="noopener">Cyclops</a></h3>
+        <p class="stack">cyclops-ui/cyclops · issue #885 · documentation</p>
+        <p>
+          A documentation contribution to Cyclops, an open-source Kubernetes deployment UI, improving clarity for
+          people setting it up for the first time.
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <section id="playground">
+    <h2>Weekend projects</h2>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/baseline.webp" target="_blank" rel="noopener">
+        <img src="Assets/baseline-card.webp"
+             srcset="Assets/baseline-thumb.webp 136w, Assets/baseline-card.webp 300w"
+             sizes="(max-width: 640px) min(100vw, 360px), 136px" alt="BaseLine" width="300" height="159" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/madhesh60/BaseLine" target="_blank" rel="noopener">BaseLine</a></h3>
+        <p class="stack">JavaScript · VS Code Extension API · MDN compatibility data</p>
+        <p>
+          A VS Code extension that performs static analysis on HTML, CSS and JavaScript against live MDN
+          browser-compatibility data and flags features that are not yet Baseline with inline hover diagnostics.
+          The extension follows redirects and caches compatibility data for 24 hours.
+        </p>
+      </div>
+    </article>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/llm-loves-internals.svg" target="_blank" rel="noopener">
+        <img src="Assets/llm-loves-internals.svg" alt="LLM Loves Internals" width="600" height="338" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/madhesh60/LLM-loves-internals" target="_blank" rel="noopener">LLM Loves Internals</a></h3>
+        <p class="stack">PyTorch · Python · FastAPI</p>
+        <p>
+          An educational roadmap and codebase that implements core transformer mechanisms from scratch in PyTorch.
+          It builds a complete GPT-style model step by step: tokeniser, embeddings, self-attention and multi-head
+          attention, residual connections and the training loop, ending in a FastAPI backend with a simple chat
+          interface.
+        </p>
+      </div>
+    </article>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/rag.svg" target="_blank" rel="noopener">
+        <img src="Assets/rag.svg" alt="RAG From Scratch" width="600" height="338" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/madhesh60/RAG" target="_blank" rel="noopener">RAG From Scratch</a></h3>
+        <p class="stack">Python · NumPy</p>
+        <p>
+          A modular, wrapper-free retrieval-augmented generation system in plain Python and NumPy. Every stage is
+          written by hand: text loaders, chunking, local embeddings, dense vector search, hybrid retrieval with
+          reciprocal rank fusion, and cross-encoder re-ranking, so the mathematics of semantic search stays visible.
+        </p>
+      </div>
+    </article>
+
+    <article class="entry">
+      <a class="thumb" href="Assets/web-scraper-crawler.svg" target="_blank" rel="noopener">
+        <img src="Assets/web-scraper-crawler.svg" alt="Web Scraper and Crawler" width="600" height="338" fetchpriority="low" decoding="async">
+      </a>
+      <div class="body">
+        <h3><a href="https://github.com/madhesh60/web-scrapper-crawler" target="_blank" rel="noopener">Web Scraper &amp; Crawler</a></h3>
+        <p class="stack">Python · asyncio · BeautifulSoup · Playwright · MCP</p>
+        <p>
+          An asynchronous crawling system exposed as an MCP server. Dual engines handle static HTML with
+          BeautifulSoup and JavaScript-rendered pages with Playwright; a breadth-first crawler respects robots.txt
+          and rate limits; and both stdio and remote SSE transports are supported.
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <section id="recognition">
+    <h2>Recognition</h2>
+    <ol class="awards">
+      <li>
+        <span class="when">2026</span>
+        <div><strong><a href="https://github.com/madhesh60/depth" target="_blank" rel="noopener">OpenCV AI Competition 2026 with AWS</a></strong>, $150 implementation award for DEPTH, the marine debris detection project.</div>
+      </li>
+      <li>
+        <span class="when">2026</span>
+        <div><strong><a href="https://medium.com/@madheshsasikala81/rag-building-reliable-ai-pipelines-0d9881357767" target="_blank" rel="noopener">Elastic Blogathon 2026</a></strong>, top 100, for the essay "RAG: Building Reliable AI Pipelines".</div>
+      </li>
+      <li>
+        <span class="when">Jan 2026</span>
+        <div><strong><a href="https://www.linkedin.com/feed/update/urn:li:activity:7426567594813464576/" target="_blank" rel="noopener">QIE Blockchain Hackathon</a></strong>, winner, with SafeMint, a trust-first token launch platform.</div>
+      </li>
+      <li>
+        <span class="when">Dec 2025</span>
+        <div><strong>Tesco Retail Hackathon</strong>, finalist, top 40 of more than 8,000 teams, with the CREO creative generator.</div>
+      </li>
+      <li>
+        <span class="when">Nov 2025</span>
+        <div><strong><a href="https://lnkd.in/p/gRjF8Tkj" target="_blank" rel="noopener">Cardano IBW 2025 Asia Hackathon</a></strong>, finalist, with a DeFi application using zero-knowledge proofs built in 30 hours.</div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="blog">
+    <h2>Selected writing</h2>
+
+    <article class="post">
+      <h3><a href="https://medium.com/@madheshsasikala81/llm-loves-tokenizers-implementing-bpe-from-zero-5fb5f0bbe9fa" target="_blank" rel="noopener">LLM Loves Tokenizers: Implementing BPE From Zero</a></h3>
+      <p class="meta">Jun 2026 · Medium</p>
+      <p>A walk through Byte Pair Encoding, implementing a tokeniser from scratch to see how text is prepared for language models.</p>
+    </article>
+
+    <article class="post">
+      <h3><a href="https://medium.com/@madheshsasikala81/rag-building-reliable-ai-pipelines-0d9881357767" target="_blank" rel="noopener">RAG: Building Reliable AI Pipelines</a></h3>
+      <p class="meta">Feb 2026 · Medium · Elastic Blogathon 2026, top 100</p>
+      <p>How to design, evaluate and deploy retrieval-augmented generation pipelines that hold up in production.</p>
+    </article>
+
+    <p class="more"><a href="https://medium.com/@madheshsasikala81" target="_blank" rel="noopener">All posts on Medium</a></p>
+  </section>
+
+  </main>
+
+  <footer>
+    <a href="#top">Back to top ↑</a>
+    <span><a href="https://github.com/madhesh60/portfolio" target="_blank" rel="noopener">Source on GitHub</a></span>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Image preview">
+    <figure>
+      <img alt="">
+      <figcaption><span></span> · <a>View source</a></figcaption>
+    </figure>
+    <button type="button" class="close" aria-label="Close">&times;</button>
+  </dialog>
+
+</body>
+</html>

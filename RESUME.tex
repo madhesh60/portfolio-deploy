@@ -1,0 +1,261 @@
+\documentclass[1pt, letterpaper]{article}
+% Packages:
+\usepackage[
+    ignoreheadfoot,
+    top=0.2 cm,
+    bottom=0.2 cm,
+    left=0.7 cm,
+    right=0.7 cm,
+    footskip=0.2 cm,
+]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0, 0, 0}
+\usepackage{enumitem}
+\setlist[itemize]{topsep=0pt, parsep=0pt, partopsep=0pt, itemsep=0pt, leftmargin=10pt}
+\usepackage{fontawesome5}
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={Madhesh's Resume},
+    pdfauthor={Madhesh},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref}
+\usepackage[pscoord]{eso-pic}
+\usepackage{calc}
+\usepackage{bookmark}
+\usepackage{lastpage}
+\usepackage{changepage}
+\usepackage{paracol}
+\usepackage{ifthen}
+\usepackage{needspace}
+\usepackage{iftex}
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+\usepackage{charter}
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt}
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\columnsep}{0.15cm}
+\pagenumbering{gobble}
+\titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{0.5pt}\titlerule]
+\titlespacing{\section}{-1pt}{0.15 cm}{0.06 cm}
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$}
+\newenvironment{highlights}{
+    \begin{itemize}[topsep=0.10 cm,parsep=0.10 cm,partopsep=0pt,itemsep=0pt,leftmargin=0 cm + 10pt]
+}{
+    \end{itemize}
+}
+\newenvironment{highlightsforbulletentries}{
+    \begin{itemize}[topsep=0.10 cm,parsep=0.10 cm,partopsep=0pt,itemsep=0pt,leftmargin=10pt]
+}{
+    \end{itemize}
+}
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{0 cm + 0.00001 cm}{0 cm + 0.00001 cm}
+}{
+    \end{adjustwidth}
+}
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 4.5 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+}
+\newenvironment{threecolentry}[3][]{
+    \onecolentry
+    \def\thirdColumn{#3}
+    \setcolumnwidth{, \fill, 4.5 cm}
+    \begin{paracol}{3}
+    {\raggedright #2} \switchcolumn
+}{
+    \switchcolumn \raggedleft \thirdColumn
+    \end{paracol}
+    \endonecolentry
+}
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+}{\par\kern\topsep}
+\let\hrefWithoutArrow\href
+
+\begin{document}
+    \begin{header}
+        \fontsize{22 pt}{22 pt}\selectfont MADHESH T \\
+        \vspace{1pt}
+        \normalsize
+        \mbox{\href{https://github.com/madhesh60}{madhesh60-Github}}%
+        \kern 5.0pt\hspace{0.3cm}\kern 5.0pt%
+        \mbox{\hrefWithoutArrow{mailto:madheshsasikala81@gmail.com}{madheshsasikala81@gmail.com}}%
+        \kern 5.0pt\hspace{0.3cm}\kern 5.0pt%
+        \mbox{\hrefWithoutArrow{tel:+916369629476}{+91 6369629476}}%
+        \kern 5.0pt\hspace{0.3cm}\kern 5.0pt%
+        \mbox{\href{https://www.linkedin.com/in/madhesh77}{Madhesh - LinkedIn}}%
+    \end{header}
+
+    \vspace{-1.5mm}
+
+    \section{EDUCATION}
+    \begin{twocolentry}{Sep 2024 -- May 2028}
+        \textbf{Chennai Institute Of Technology} -- B.Tech Information Technology
+    \end{twocolentry}
+    \begin{onecolentry}
+        \begin{itemize}
+            \item \textbf{CGPA:} 8.4/10 \hspace{4pt} \textbf{Coursework:} Software Engineering, DBMS, Operating Systems, Algorithms, Web Frameworks, Networking
+        \end{itemize}
+    \end{onecolentry}
+
+    \vspace{-1pt}
+
+    \section{TECHNICAL SKILLS}
+    \begin{onecolentry}
+        \begin{itemize}
+            \item \textbf{Languages:} Python, Java, JavaScript, TypeScript, SQL, Solidity, Rust \vspace{-2pt}
+            \item \textbf{AI/ML \& Deep Learning:} PyTorch, TensorFlow, OpenCV, YOLO, CNNs, Scikit-Learn, Pandas, NumPy, NLP \vspace{-2pt}
+            \item \textbf{LLM \& Agentic AI:} RAG, Prompt Engineering, Fine-Tuning, LangChain, LangGraph, MCP, Multi-Agent Systems \vspace{-2pt}
+            \item \textbf{Web \& Cloud:} React.js, Node.js, FastAPI, REST APIs, MongoDB, MySQL, Docker, Kubernetes, AWS, CI/CD \vspace{-2pt}
+            \item \textbf{Tools:} Git, GitHub Actions, Postman, Firebase, Redis, Kafka, Linux, Jupyter, VS Code \vspace{-2pt}
+        \end{itemize}
+    \end{onecolentry}
+
+    \vspace{-1pt}
+
+    \section{PROJECTS}
+    \vspace{1pt}
+
+    \begin{twocolentry}{
+        {\hrefWithoutArrow{https://github.com/madhesh60/molecule}{\,\faExternalLink*}}%
+    }
+        \vspace{-3pt}
+        \textbf{Molecule -- MCP Memory Server for AI Agents |}
+        \textit{Python, FastMCP, SQLite, Sentence-Transformers}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \vspace{0mm}
+        \begin{itemize}
+            \item Engineered a drop-in \textbf{MCP server} for persistent agent memory, reducing context token usage by \textbf{78\%}.
+            \item Designed a \textbf{hybrid search router} (semantic embeddings + BM25 + heading match) with a self-learning feedback loop.
+            \item Built zero-LLM fact extraction pipeline with deduplication, conflict detection, and TTL-based expiry.
+        \end{itemize}
+    \end{onecolentry}
+    \vspace{0.8mm}
+
+    \begin{twocolentry}{
+        {\hrefWithoutArrow{https://github.com/madhesh60/CREO-for-retail.git}{\,\faExternalLink*}}%
+    }
+        \vspace{-3pt}
+        \textbf{AI Retail Creative Studio |} \textit{Python, FastAPI, React, OpenCV, Docker, Kubernetes}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \vspace{0mm}
+        \begin{itemize}
+            \item Developed a \textbf{generative AI} system producing retail creatives with strict brand compliance enforcement.
+            \item Built fail-fast validation engine blocking prohibited claims and layout violations, cutting rejections by \textbf{60\%}.
+            \item Deployed \textbf{computer vision pipeline} (OpenCV) for person/alcohol detection and safe-zone enforcement.
+        \end{itemize}
+    \end{onecolentry}
+    \vspace{0.8mm}
+
+    \begin{twocolentry}{
+        {\hrefWithoutArrow{https://github.com/madhesh60/logos_reasoning_agent}{\,\faExternalLink*}}%
+    }
+        \vspace{-3pt}
+        \textbf{LOGOS -- Multi-Agent Research System |}
+        \textit{Azure AI Foundry, Python, FastAPI, MCP, Docker}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \vspace{0mm}
+        \begin{itemize}
+            \item Orchestrated a \textbf{6-agent reasoning pipeline} on Azure AI Foundry using Responses and Agents Run APIs.
+            \item Integrated real-time web search via \textbf{MCP} with Tavily and Bing for retrieval-augmented generation.
+            \item Architected dynamic memory layers for user profiles, entity tracking, and cross-session context.
+        \end{itemize}
+    \end{onecolentry}
+    \vspace{0.8mm}
+
+    \begin{twocolentry}{
+        {\hrefWithoutArrow{https://github.com/madhesh60/BaseLine}{\,\faExternalLink*}}%
+    }
+        \vspace{-3pt}
+        \textbf{BaseLine -- Browser Compatibility Checker |} \textit{JavaScript, VS Code Extension API, MDN BCD API}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \vspace{0mm}
+        \begin{itemize}
+            \item Built a VS Code extension performing \textbf{static analysis} on HTML/CSS/JS against live MDN compatibility data.
+            \item Engineered redirect-aware HTTP fetcher with 24-hour caching and inline hover diagnostics.
+        \end{itemize}
+    \end{onecolentry}
+
+    \vspace{-1pt}
+
+    \section{OPEN SOURCE CONTRIBUTIONS}
+    \vspace{1pt}
+
+    \begin{twocolentry}{
+        {\hrefWithoutArrow{https://github.com/pytorch/executorch/pull/19508}{\,\faExternalLink*}}%
+    }
+        \vspace{-3pt}
+        \textbf{PyTorch ExecuTorch -- Android Docs Refactor |}
+        \textit{PyTorch, ExecuTorch, CI/CD, Javadoc}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \vspace{0mm}
+        \begin{itemize}
+            \item Contributed Javadoc API reference and restructured Android SDK sidebar navigation for the official site.
+            \item Resolved CI/CD pipeline failures in link-checking and enforced Google-style Java formatting standards.
+        \end{itemize}
+    \end{onecolentry}
+    \vspace{0.8mm}
+
+    \begin{twocolentry}{
+        {\hrefWithoutArrow{https://github.com/sktime/sktime/pull/9546}{\,\faExternalLink*}}%
+    }
+        \vspace{-3pt}
+        \textbf{sktime -- Automated Lint Failure Guidance |}
+        \textit{GitHub Actions, CI/CD, pre-commit, Python}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \vspace{0mm}
+        \begin{itemize}
+            \item Built a GitHub Actions workflow that auto-posts fix instructions when lint checks fail on pull requests.
+            \item Replaced opaque CI errors with actionable pre-commit guidance, improving contributor onboarding.
+        \end{itemize}
+    \end{onecolentry}
+
+    \vspace{-1pt}
+
+    \section{ACHIEVEMENTS}
+    \begin{onecolentry}
+        \begin{itemize}
+            \item \textbf{\href{https://medium.com/@madheshsasikala81/rag-building-reliable-ai-pipelines-0d9881357767}{Elastic Blogathon 2026 -- Top 100}} -- Published technical blog on RAG: Building Reliable AI Pipelines \hfill \textit{2026}
+            \item \textbf{\href{https://www.linkedin.com/feed/update/urn:li:activity:7426567594813464576/?rcm=ACoAAE75s30BtxiAeYQDdY0DUh39cPFwdczGKS8}{QIE Blockchain Hackathon Winner}} -- Built SafeMint, trust-first token launch platform \hfill \textit{Jan 2026}
+            \item \textbf{Tesco Retail Hackathon Finalist} -- GenAI creative generator; Top 40 out of 8000+ teams \hfill \textit{Dec 2025}
+            \item \textbf{Cardano IBW 2025 Asia Hackathon Finalist} -- DeFi app with ZK-Proofs, built in 30 hours \hfill \textit{Nov 2025}
+            \item \textbf{\href{https://devpost.com/software/baseline-extension}{Chrome Baseline Hackathon}} -- Top 10\% globally for IDE extension scanning unsupported web features \hfill \textit{Oct 2025}
+        \end{itemize}
+    \end{onecolentry}
+
+    \vspace{-1pt}
+
+    \section{CODING PROFILES}
+    \begin{onecolentry}
+        \begin{itemize}
+            \item \textbf{\href{https://leetcode.com/u/madheshcode7/}{LeetCode}:} 420+ problems solved, contest rating 1435, top 60\% globally \hspace{6pt} \textbf{CodeChef:} Contest rating 900+
+        \end{itemize}
+    \end{onecolentry}
+
+\end{document}

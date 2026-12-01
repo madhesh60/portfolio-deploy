@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Personal notes · By Madhesh</title>
+  <meta name="description" content="Madhesh on investing, food and beverage businesses, conversation, writing, animal welfare and everyday health.">
+  <link rel="icon" type="image/svg+xml" href="Assets/favicon.svg">
+  <script>
+    // Apply a saved preference before the first paint, including local file previews.
+    const root = document.documentElement;
+    try {
+      const preview = location.protocol === 'file:' && new URLSearchParams(location.search).get('theme');
+      const theme = preview || localStorage.getItem('portfolio-theme');
+      if (theme === 'dark' || theme === 'light') root.dataset.preference = theme;
+    } catch {}
+    root.dataset.theme = root.dataset.preference || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to personal notes</a>
+  <header class="site-header">
+    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+      <svg class="moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 14A8.8 8.8 0 0 1 10 3.5 8.8 8.8 0 1 0 20.5 14Z"/></svg>
+      <svg class="sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+    </button>
+    <a class="portfolio-return" href="index.html">← Madhesh’s portfolio</a>
+    <h1>Personal notes</h1>
+  </header>
+  <main id="main" class="personal-notes">
+    <p>I enjoy watching a match or seeing a film in a theatre. These days, I’d like to leave
+      a little more time for reading, even if it’s just a few pages between classes.</p>
+
+    <section>
+      <h2>Money &amp; investing</h2>
+      <p>I’d like to get better at managing my money. One thing I enjoy about learning
+        to invest in stocks is getting to know the companies behind them, from what they
+        sell to how they make a profit.</p>
+    </section>
+
+    <section>
+      <h2>Growing a food business</h2>
+      <p>I’d like to help a food or beverage business grow. I’m curious about how it runs
+        day to day and what I could do to make things work better.</p>
+    </section>
+
+    <section>
+      <h2>A good conversation</h2>
+      <p>I like talking to people about whatever comes up. I enjoy sharing a story and
+        hearing one in return, especially when someone tells me how they got into something
+        I’ve never tried.</p>
+    </section>
+
+    <section>
+      <h2>Writing things down</h2>
+      <p>I write down things I’m thinking about. Sometimes a note turns into a blog post.
+        I’m also trying to write songs.</p>
+      <p class="more"><a href="https://medium.com/@madheshsasikala81/a-medley-of-life-reflections-1973f9757e3b">A Medley of Life Reflections</a> · A personal essay</p>
+    </section>
+
+    <section>
+      <h2>Animals &amp; their habitats</h2>
+      <p>I love animals and enjoy spending time in nature. I’d like to explore more
+        of the places animals live and learn how they find food and shelter.
+        I’d also like to volunteer with a local animal welfare group and learn the basics
+        of caring for animals from people who do it every day.</p>
+    </section>
+
+    <section>
+      <h2>Health &amp; habits</h2>
+      <p>I tend to think about health in everyday terms. When the week gets busy, I still want to
+        get enough sleep, move around and have some time to clear my head. Looking after
+        my mental health matters to me as much as looking after my body.</p>
+    </section>
+  </main>
+</body>
+</html>
